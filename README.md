@@ -161,7 +161,7 @@ MINIUS consolida la convergencia institucional de laboratorios y equipos de UTN 
 
 **Universidad Tecnológica Nacional — Facultad Regional Avellaneda (UTN-FRA)**  
 Campus Villa Domínico · Av. Ramón Franco 5050 (B1874ABY), Villa Domínico, Avellaneda, Buenos Aires, Argentina  
-**Email:** `minius@fra.utn.edu.ar` · **Tel.:** +54 11 4353 0220 · **Web:** [https://minius-grupo-utn.github.io/](https://minius-grupo-utn.github.io/)
+**Email:** `minius@fra.utn.edu.ar` · **Web:** [https://minius-grupo-utn.github.io/](https://minius-grupo-utn.github.io/)
 
 <div align="center">
   <sub>Documento de referencia institucional: <code>UTNA-MINIUS-A000-1F</code> (Rev1F · 27/12/2026) · Marco normativo: Ordenanza CS UTN N.º 1292</sub>
